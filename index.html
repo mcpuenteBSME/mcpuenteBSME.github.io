@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#080a0d" />
     <meta
       name="description"
-      content="Mechanical engineering portfolio of Michael C. Puente: machine design, CAD, analysis, controls, MEP coordination, and hands-on diagnostics."
+      content="Mechanical engineering portfolio of Michael C. Puente: machine design, machining, CAD, analysis, controls, MEP coordination, and hands-on diagnostics."
     />
     <title>Michael C. Puente | Mechanical Engineering</title>
     <link
@@ -14,7 +14,7 @@
       type="image/svg+xml"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23080a0d'/%3E%3Cpath d='M14 46V18h8l10 16 10-16h8v28h-8V31L32 46 22 31v15z' fill='%23ffb000'/%3E%3C/svg%3E"
     />
-    <link rel="stylesheet" href="styles.css?v=20260927-research" />
+    <link rel="stylesheet" href="styles.css?v=20261229" />
     <script src="script.js" defer></script>
   </head>
   <body>
@@ -32,7 +32,7 @@
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="header-cta" href="Michael_Puente_Engineering_Portfolio.pdf?v=20260925" download>
+      <a class="header-cta" href="Michael_Puente_Engineering_Portfolio.pdf?v=20261229" download>
         Portfolio PDF <span aria-hidden="true">↗</span>
       </a>
     </header>
@@ -46,11 +46,11 @@
           <p class="hero-lede">
             I’m a mechanical engineering student at UTSA, grateful for the chance to learn from
             professors, teammates, and the people I work alongside. I bring curiosity and care to
-            machine design, analysis, controls, and building systems—and I enjoy seeing the work through.
+            machine design, machining, analysis, controls, and building systems.
           </p>
           <div class="hero-actions">
             <a class="button button-primary" href="#work">View selected work <span aria-hidden="true">↓</span></a>
-            <a class="button button-secondary" href="Michael_Puente_Resume.pdf?v=20260925" download>Download résumé</a>
+            <a class="button button-secondary" href="Michael_Puente_Resume.pdf?v=20261229" download>Download résumé</a>
           </div>
         </div>
 
@@ -178,7 +178,7 @@
         <div class="section-heading reveal">
           <p class="section-index">01 / Selected work</p>
           <h2 id="work-title">Engineering across the whole chain.</h2>
-          <p>Model the geometry. Check the loads. Document the change. Test what actually happens.</p>
+          <p>My projects include a gear reducer I designed in SolidWorks, an <a class="shop-link" href="#hammer">aluminum hammer</a> I machined at UTSA, plumbing permit revisions, and a motor control circuit.</p>
         </div>
 
         <article class="project project-feature reveal" id="gearbox">
@@ -225,17 +225,77 @@
           </div>
         </article>
 
-        <article class="project project-feature project-reverse reveal" id="masjid">
+        <article class="project project-feature project-reverse reveal" id="hammer" aria-labelledby="hammer-title">
+          <div class="project-copy">
+            <div class="project-meta">
+              <span>Manufacturing Practices Lab</span>
+              <span>Fall 2026</span>
+            </div>
+            <p class="project-number">02</p>
+            <h3 id="hammer-title">Two-Piece Aluminum Hammer</h3>
+            <p class="project-summary">
+              I followed the lab instructions to machine and assemble my own hammer at UTSA.
+              I made both parts independently, starting with round aluminum stock for the handle
+              and rectangular stock for the head.
+            </p>
+            <ul class="project-points">
+              <li>Turned the handle on a lathe, forming the grooved grip and threaded end</li>
+              <li>Shaped the head on a vertical mill and cut lettering into both sides</li>
+              <li>Screwed the handle into the threaded hole in the head to complete the assembly</li>
+            </ul>
+            <p class="scope-note">Making the two parts gave me a better appreciation for the machinist’s work. While I was turning the handle, I had to consider how it would fit the head I’d make next on the mill.</p>
+          </div>
+          <div class="project-media hammer-gallery" role="group" aria-label="Hammer photographs. Select a view to enlarge it.">
+            <figure>
+              <button class="image-button" type="button" aria-label="Enlarge assembled hammer" data-image="assets/hammer-assembled.jpg" data-caption="The assembled aluminum hammer, with UTSA lettering and a grooved grip.">
+                <img src="assets/hammer-assembled.jpg" width="1152" height="1536" alt="Finished aluminum hammer showing the UTSA side and the full turned handle" loading="lazy" decoding="async" />
+              </button>
+              <figcaption>Assembled hammer</figcaption>
+            </figure>
+            <figure>
+              <button class="image-button" type="button" aria-label="Enlarge head and handle" data-image="assets/hammer-parts.jpg" data-caption="The rectangular head and turned handle before assembly.">
+                <img src="assets/hammer-parts.jpg" width="1152" height="1536" alt="Separate head and handle with the threaded end visible above the narrower shaft" loading="lazy" decoding="async" />
+              </button>
+              <figcaption>Head and handle</figcaption>
+            </figure>
+            <figure>
+              <button class="image-button" type="button" aria-label="Enlarge threaded joint" data-image="assets/hammer-threads.jpg" data-caption="The external threads on the handle engage the internal threads in the head.">
+                <img src="assets/hammer-threads.jpg" width="1152" height="1536" alt="Close-up of external threads on the handle beside the internally threaded hole in the hammer head" loading="lazy" decoding="async" />
+              </button>
+              <figcaption>Threaded joint</figcaption>
+            </figure>
+            <figure>
+              <button class="image-button" type="button" aria-label="Enlarge UTSA lettering" data-image="assets/hammer-utsa-detail.jpg" data-caption="I cut the UTSA lettering into the front of the head on a vertical mill.">
+                <img src="assets/hammer-utsa-detail.jpg" width="1152" height="1536" alt="Close-up of the recessed UTSA lettering on the face of the hammer" loading="lazy" decoding="async" />
+              </button>
+              <figcaption>UTSA lettering</figcaption>
+            </figure>
+            <figure>
+              <button class="image-button" type="button" aria-label="Enlarge reverse side" data-image="assets/hammer-reverse.jpg" data-caption="The other side of the assembled hammer shows the second inscription.">
+                <img src="assets/hammer-reverse.jpg" width="1152" height="1536" alt="Reverse view of the assembled hammer showing the engraved head and grooves in the handle" loading="lazy" decoding="async" />
+              </button>
+              <figcaption>Reverse side</figcaption>
+            </figure>
+            <figure>
+              <button class="image-button" type="button" aria-label="Enlarge lettering detail" data-image="assets/hammer-reverse-detail.jpg" data-caption="A closer look at the milled letters on the reverse side of the head.">
+                <img src="assets/hammer-reverse-detail.jpg" width="1152" height="1536" alt="Close-up of the recessed letter shapes and tool marks on the back of the head" loading="lazy" decoding="async" />
+              </button>
+              <figcaption>Lettering detail</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="project project-feature reveal" id="masjid">
           <div class="project-copy">
             <div class="project-meta">
               <span>AutoCAD plumbing redesign</span>
               <span>Approved for portfolio use</span>
             </div>
-            <p class="project-number">02</p>
+            <p class="project-number">03</p>
             <h3>Masjid Al-Ekhlas Permit Revision</h3>
             <p class="project-summary">
-              Architectural floor-plan changes required new fixtures, relocated equipment,
-              revised routing, and removal of obsolete work across the P.3–P.9 permit set.
+              I revised six plumbing permit sheets in AutoCAD for engineer review after
+              floor plan changes affected the fixture layout, equipment locations, and pipe routing.
             </p>
             <ul class="project-points">
               <li>Added sanitary, vent, domestic-water, and tempered-water-return connections</li>
@@ -260,13 +320,13 @@
           </div>
         </article>
 
-        <article class="project project-feature reveal" id="controls">
+        <article class="project project-feature project-reverse reveal" id="controls">
           <div class="project-copy">
             <div class="project-meta">
               <span>Instrumentation + controls</span>
               <span>Team laboratory project</span>
             </div>
-            <p class="project-number">03</p>
+            <p class="project-number">04</p>
             <h3>Arduino DC Motor Speed Control</h3>
             <p class="project-summary">
               Built and tested a PWM speed-control system using an Arduino Uno, 2N2222 transistor,
@@ -374,8 +434,9 @@
             <h3>Commercial MEP Preconstruction</h3>
             <p class="experience-role">Mechanical Engineering Intern · Sur Texas LLC</p>
             <p>
-              Reviews HVAC and plumbing bid drawings, completes equipment and material takeoffs,
-              tracks revisions and scope changes, and supports plan and schedule updates under PE review.
+              I’ve prepared HVAC and plumbing takeoffs for more than 100 commercial projects.
+              I measure pipe and duct runs in Bluebeam Revu, count equipment and fixtures,
+              and track scope changes in Excel.
             </p>
             <p class="privacy-note">The walkthrough below is cropped to the drawing area.</p>
             <p class="tool-line">Bluebeam Revu · AutoCAD/Revit · Excel</p>
@@ -466,6 +527,16 @@
           </div>
         </div>
 
+        <div class="coursework reveal">
+          <h3 class="section-index">Fall 2026 coursework</h3>
+          <ul>
+            <li>Aircraft Performance</li>
+            <li>Dynamic Systems &amp; Control</li>
+            <li>Manufacturing Engineering</li>
+            <li><a class="shop-link" href="#hammer">Manufacturing Practices Lab<span aria-hidden="true"> ↗</span></a></li>
+          </ul>
+        </div>
+
         <div class="capability-grid reveal">
           <div>
             <span>01</span>
@@ -485,7 +556,7 @@
           <div>
             <span>04</span>
             <h3>Shop + field</h3>
-            <p>Measurement, equipment verification, calipers, multimeters, hand and power tools</p>
+            <p>Lathe turning, vertical milling, equipment verification, calipers, multimeters, hand and power tools</p>
           </div>
         </div>
       </section>
@@ -503,8 +574,8 @@
         <div class="contact-actions reveal">
           <a href="mailto:mpuente02@icloud.com">mpuente02@icloud.com <span aria-hidden="true">↗</span></a>
           <a href="tel:+12105487189">(210) 548-7189 <span aria-hidden="true">↗</span></a>
-          <a href="Michael_Puente_Engineering_Portfolio.pdf?v=20260925" download>Download portfolio <span aria-hidden="true">↓</span></a>
-          <a href="Michael_Puente_Resume.pdf?v=20260925" download>Download résumé <span aria-hidden="true">↓</span></a>
+          <a href="Michael_Puente_Engineering_Portfolio.pdf?v=20261229" download>Download portfolio <span aria-hidden="true">↓</span></a>
+          <a href="Michael_Puente_Resume.pdf?v=20261229" download>Download résumé <span aria-hidden="true">↓</span></a>
         </div>
       </section>
     </main>

@@ -570,3 +570,34 @@ footer p { margin: 0; }
 @media(prefers-reduced-motion:reduce) {
   .research-cover-icon { transition: none; }
 }
+
+/* Manufacturing lab and coursework */
+.shop-link { color: var(--accent); text-underline-offset: .23em; text-decoration-thickness: 1px; }
+.shop-link:hover, .shop-link:focus-visible { color: var(--paper); }
+.hammer-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.35rem .85rem;
+  align-content: start;
+}
+.hammer-gallery figure { margin: 0; min-width: 0; }
+.hammer-gallery .image-button { display: block; width: 100%; background: var(--ink); }
+.hammer-gallery .image-button img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: contain; }
+.hammer-gallery .image-button:hover img { transform: none; filter: none; }
+.hammer-gallery .image-button:hover, .hammer-gallery .image-button:focus-visible { border-color: var(--accent); }
+.hammer-gallery figcaption { margin-top: .55rem; color: #c4cdd6; font-size: .8rem; line-height: 1.35; }
+.lightbox:has(img[src*="assets/hammer-"]) { width: min(94vw, 57vh); }
+.lightbox img[src*="assets/hammer-"] { background: var(--ink); max-height: 76vh; height: auto; }
+.coursework { margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid var(--line); }
+.coursework h3.section-index { margin: 0 0 1.2rem; }
+.coursework ul { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); list-style: none; gap: .9rem 1rem; margin: 0; padding: 0; }
+.coursework li { font-size: clamp(.9rem, 1.2vw, 1.05rem); }
+.about-section .coursework + .capability-grid { margin-top: 2rem; }
+@media (max-width: 1000px) {
+  .coursework ul { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 620px) {
+  .hammer-gallery { grid-template-columns: 1fr 1fr; gap: 1rem .7rem; }
+  .coursework ul { grid-template-columns: 1fr; }
+  .coursework { margin-top: 2.5rem; }
+}
